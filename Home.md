@@ -6,7 +6,7 @@ This is made in Python .
 
 For running the program , you need to install this one dependency - wolframalpha, to install it simply in your CMD or Terminal type - 
 
-`$ pip install wolframalpha`
+`$ pip install wolframalpha api`
 
 Now run the python program and enjoy !
 
